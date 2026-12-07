@@ -1,26 +1,36 @@
 [
   {
-    "id": "01-create",
+    "id": "01-sound",
     "width": 1080,
     "height": 1920
   },
   {
-    "id": "02-editor",
+    "id": "02-channel",
     "width": 1080,
     "height": 1920
   },
   {
-    "id": "03-erase",
+    "id": "03-create",
     "width": 1080,
     "height": 1920
   },
   {
-    "id": "04-animated",
+    "id": "04-editor",
     "width": 1080,
     "height": 1920
   },
   {
-    "id": "05-share",
+    "id": "05-erase",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "id": "06-animated",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "id": "07-share",
     "width": 1080,
     "height": 1920
   },

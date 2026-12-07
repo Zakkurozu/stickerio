@@ -1,0 +1,61 @@
+{
+  "listing-01.jpg": {
+    "width": 1080,
+    "height": 2315,
+    "matches": [
+      {
+        "height": 71.66886300002969,
+        "text": "stickerio",
+        "width": 299.6758728027344,
+        "x": 57.07795123451152,
+        "y": 83.61687613407109
+      }
+    ]
+  },
+  "listing-06.jpg": {
+    "width": 1080,
+    "height": 2311,
+    "matches": [
+      {
+        "height": 34.04340686517611,
+        "text": "Channel Stickerio tersedia",
+        "width": 419.254638671875,
+        "x": 46.95652635505644,
+        "y": 1830.2080455053515
+      },
+      {
+        "height": 34.066653108101725,
+        "text": "Stickerio dan dapat dilihat penonton channel.",
+        "width": 647.3291625976562,
+        "x": 171.05592368719653,
+        "y": 2012.047966402074
+      }
+    ]
+  },
+  "listing-07.jpg": {
+    "width": 1080,
+    "height": 2318,
+    "matches": [
+      {
+        "height": 33.691860198974545,
+        "text": "Stickerio \u2022 Stickerio",
+        "width": 329.71960449218744,
+        "x": 373.4579588847473,
+        "y": 1684.5930233046552
+      }
+    ]
+  },
+  "home-light.png": {
+    "width": 393,
+    "height": 851,
+    "matches": [
+      {
+        "height": 27.96713615023477,
+        "text": "stickerio",
+        "width": 121.69035532994923,
+        "x": 21.94416365345175,
+        "y": 27.96713611028164
+      }
+    ]
+  }
+}

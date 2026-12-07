@@ -55,7 +55,7 @@ try {
   assert.equal(await browser.evaluate(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));document.querySelector('[data-menu-toggle]').getAttribute('aria-expanded')`),'false');
   report.interactions.push('Mobile navigation opens and Escape closes it.');
   assert.equal(await browser.evaluate(`document.querySelector('[data-preview]').click();document.querySelector('#image-viewer').open`),true);
-  assert.equal(await browser.evaluate(`document.querySelector('[data-download]').getAttribute('href')`),'assets/store/01-create.png');
+  assert.equal(await browser.evaluate(`document.querySelector('[data-download]').getAttribute('href')`),'assets/store/01-sound.png');
   assert.equal(await browser.evaluate(`document.querySelector('[data-close]').click();document.querySelector('#image-viewer').open`),false);
   report.interactions.push('Gallery dialog opens/closes and provides the matching PNG download.');
   assert.equal(await browser.evaluate(`document.querySelector('details').open=true;document.querySelector('details').open`),true);
